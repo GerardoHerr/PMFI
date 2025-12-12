@@ -1,0 +1,12 @@
+#-*- coding: utf-8 -*-
+
+from django.db import models
+
+class Recomendacion(models.Model):
+    class Meta:
+        pass
+
+    descripcion = models.CharField()
+    fechaEmision = models.DateField()
+
+
